@@ -21,11 +21,11 @@ a:hover{text-decoration:underline}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 
 /* top bar */
-.topbar{border-top:4px solid var(--blue);border-bottom:1px solid var(--line)}
-.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
-.topbar .name{font-weight:700;font-size:18px;color:var(--ink)}
+.topbar{background:var(--blue);color:var(--white)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.topbar .name{font-weight:700;font-size:19px;color:var(--white)}
 .topbar .name:hover{text-decoration:none}
-.topbar .mail{font-size:15px}
+.topbar .mail{font-size:15px;color:var(--white)}
 
 /* profile */
 .profile{padding:40px 0 32px;border-bottom:1px solid var(--line)}
@@ -34,6 +34,7 @@ a:hover{text-decoration:underline}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
 h1{font-size:36px;line-height:1.15;margin:0 0 6px;font-weight:700}
 .designation{font-size:19px;margin:0;color:var(--ink)}
+.institution{font-size:18px;margin:2px 0 0;color:var(--blue);font-weight:600}
 .quals{margin:2px 0 16px;color:var(--grey)}
 .details{list-style:none;margin:0 0 16px;padding:0;font-size:16px}
 .details li{margin:2px 0}
@@ -89,9 +90,16 @@ ul.simple li{margin:0 0 8px}
 ul.simple .sub{color:var(--grey)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px}
 
-footer{border-top:1px solid var(--line);padding:22px 0 36px;font-size:14px;color:var(--grey)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-footer a{color:var(--grey)}
+footer{background:var(--blue);color:#DCE7FF;font-size:15px;margin-top:40px}
+footer a{color:var(--white)}
+.foot-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding:40px 0 28px}
+.foot-cols h4{color:var(--white);font-size:15px;margin:0 0 10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.foot-cols ul{list-style:none;margin:0;padding:0}
+.foot-cols li{margin:0 0 6px}
+.foot-name{color:var(--white);font-size:20px;font-weight:700;margin:0 0 4px}
+.foot-cols p{margin:0 0 4px}
+.foot-note{margin-top:12px!important;color:var(--white)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.25);padding-top:16px;padding-bottom:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px}
 
 @media (max-width:760px){
   .profile .wrap{grid-template-columns:1fr;gap:20px}
@@ -99,6 +107,7 @@ footer a{color:var(--grey)}
   h1{font-size:30px}
   .interests,.two{grid-template-columns:1fr}
   .rows li{grid-template-columns:1fr;gap:2px}
+  .foot-cols{grid-template-columns:1fr 1fr;gap:24px}
   .topbar .mail{display:none}
   .wrap{padding:0 16px}
 }
@@ -121,6 +130,7 @@ footer a{color:var(--grey)}
     <div>
       <h1>Ruhit Bardhan</h1>
       <p class="designation">Academic Associate, Operations Management</p>
+      <p class="institution">Indian School of Business</p>
       <p class="quals">M.Sc. (Mathematics), M.Ed.</p>
       <ul class="details">
         <li><span>Email</span><a href="mailto:ruhitmbardhan@gmail.com">ruhitmbardhan@gmail.com</a></li>
@@ -361,13 +371,51 @@ footer a{color:var(--grey)}
 
 <footer>
   <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <p class="foot-name">Ruhit Bardhan</p>
+        <p>Academic Associate, Operations Management</p>
+        <p>Indian School of Business</p>
+        <p class="foot-note">Seeking PhD opportunities in learning analytics, Education 5.0, ethnomathematics and decision science.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:ruhitmbardhan@gmail.com">ruhitmbardhan@gmail.com</a></li>
+          <li>SAS Nagar, Punjab, India</li>
+          <li><a href="https://drive.google.com/drive/folders/1-jIdbkk4rQtgx1xmrkELcM54rw8iXZBq" target="_blank" rel="noopener">Curriculum Vitae</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Profiles</h4>
+        <ul>
+          <li><a href="https://scholar.google.com/citations?user=I8dN0ZsAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.scopus.com/authid/detail.uri?authorId=60105954400" target="_blank" rel="noopener">Scopus</a></li>
+          <li><a href="https://orcid.org/0000-0002-6170-4816" target="_blank" rel="noopener">ORCID</a></li>
+          <li><a href="https://www.researchgate.net/profile/Ruhit-Bardhan" target="_blank" rel="noopener">ResearchGate</a></li>
+          <li><a href="https://www.linkedin.com/in/ruhit-bardhan/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="#research">Research Interests</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#education">Education</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><div class="foot-bottom">
     <span>© 2026 Ruhit Bardhan · Last updated December 2026</span>
     <span>
       <a href="http://www.freevisitorcounters.com">Free Visitor Counters</a>
       <script type="text/javascript" src="https://www.freevisitorcounters.com/auth.php?id=978a2a63b8d47bfeea2624bf382ddbbcadb8d7ea"></script>
       <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1520520/t/13"></script>
     </span>
-  </div>
+  </div></div>
 </footer>
 
 <script>
@@ -390,6 +438,7 @@ footer a{color:var(--grey)}
       show(id, true);
     });
   });
+  window.addEventListener("hashchange", function(){ show(location.hash.slice(1) || "overview", true); });
   show(location.hash.slice(1) || "overview", false);
 })();
 </script>
