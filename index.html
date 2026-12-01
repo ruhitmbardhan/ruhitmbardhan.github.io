@@ -3,414 +3,365 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ruhit Bardhan — Mathematics & Mathematics Education</title>
-<meta name="description" content="Ruhit Bardhan: research in neutrosophic decision sciences, spectral hypergraph theory, bi-complex analysis, ethnomathematics and learning analytics.">
+<title>Ruhit Bardhan</title>
+<meta name="description" content="Ruhit Bardhan – learning analytics, Education 5.0, ethnomathematics and decision science. Seeking PhD opportunities.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F6F5FA; --surface:#FFFFFF; --ink:#1D1930; --muted:#615C74; --line:#E2DFEC;
-  --violet:#4B2A8C; --violet-soft:#EEE8F8; --gold:#B5851F; --gold-soft:#F6ECD3;
-  --edu:#1F6E6A; --edu-soft:#E2F1EF;
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --paper:#14111D; --surface:#1C1828; --ink:#ECE9F5; --muted:#A49FB6; --line:#2F2A3F;
-    --violet:#B9A0F2; --violet-soft:#2A2340; --gold:#E2B95A; --gold-soft:#332A17;
-    --edu:#6FC7BF; --edu-soft:#17302E; color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --paper:#14111D; --surface:#1C1828; --ink:#ECE9F5; --muted:#A49FB6; --line:#2F2A3F;
-  --violet:#B9A0F2; --violet-soft:#2A2340; --gold:#E2B95A; --gold-soft:#332A17;
-  --edu:#6FC7BF; --edu-soft:#17302E; color-scheme:dark;
+  --blue:#0161FD; --blue-tint:#F2F6FF; --ink:#1B1B1B; --grey:#5A5F6A; --line:#E3E6EB; --white:#FFFFFF;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.125rem;line-height:1.65}
-a{color:var(--violet);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:3px}
-img{max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font-family:"Source Sans 3",Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 
-/* nav */
-.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:24px;height:60px}
-.nav .brand{font-family:var(--serif);font-weight:600;font-size:1.15rem;color:var(--ink);text-decoration:none;white-space:nowrap}
-.nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
-.nav ul::-webkit-scrollbar{display:none}
-.nav ul a{font-family:var(--sans);font-size:.88rem;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:6px;white-space:nowrap}
-.nav ul a:hover{color:var(--ink);background:var(--violet-soft)}
+/* top bar */
+.topbar{border-top:4px solid var(--blue);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.topbar .name{font-weight:700;font-size:18px;color:var(--ink)}
+.topbar .name:hover{text-decoration:none}
+.topbar .mail{font-size:15px}
 
-/* hero */
-.hero{padding:64px 0 40px}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.who{display:flex;gap:24px;align-items:flex-start}
-.portrait{flex:none;width:132px;height:160px;border-radius:4px;overflow:hidden;background:var(--violet-soft);border:1px solid var(--line);display:grid;place-items:center;font-size:2.4rem;color:var(--violet);font-weight:600}
-.portrait img{width:100%;height:100%;object-fit:cover;display:block}
-h1{font-size:clamp(2.6rem,5.4vw,4rem);line-height:1.02;font-weight:500;margin:0 0 10px;letter-spacing:-.02em}
-.role{font-family:var(--sans);font-size:.98rem;color:var(--muted);margin:0;line-height:1.5}
-.role b{color:var(--ink);font-weight:600}
-.lede{font-size:1.25rem;line-height:1.55;margin:28px 0 22px;max-width:36ch}
-.profiles{display:flex;flex-wrap:wrap;gap:8px;font-family:var(--sans);font-size:.88rem}
-.profiles a{text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--surface);padding:6px 12px;border-radius:999px}
-.profiles a:hover{border-color:var(--violet);color:var(--violet)}
-.profiles a.cv{background:var(--violet);border-color:var(--violet);color:var(--surface)}
-.profiles a.cv:hover{color:var(--surface);filter:brightness(1.1)}
+/* profile */
+.profile{padding:40px 0 32px;border-bottom:1px solid var(--line)}
+.profile .wrap{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:start}
+.photo{width:200px;height:240px;background:var(--blue-tint);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:700;color:var(--blue);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+h1{font-size:36px;line-height:1.15;margin:0 0 6px;font-weight:700}
+.designation{font-size:19px;margin:0;color:var(--ink)}
+.quals{margin:2px 0 16px;color:var(--grey)}
+.details{list-style:none;margin:0 0 16px;padding:0;font-size:16px}
+.details li{margin:2px 0}
+.details span{display:inline-block;width:84px;color:var(--grey)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.links a{font-size:15px;border:1px solid var(--line);padding:5px 12px;border-radius:3px;color:var(--ink)}
+.links a:hover{border-color:var(--blue);color:var(--blue);text-decoration:none}
+.links a.cv{background:var(--blue);border-color:var(--blue);color:var(--white)}
+.links a.cv:hover{color:var(--white);background:#0050D6}
+.seeking{border-left:4px solid var(--blue);background:var(--blue-tint);padding:14px 18px;font-size:16px}
+.seeking strong{color:var(--blue)}
 
-/* research map */
-.map{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 18px 12px}
-.map-head{font-family:var(--sans);font-size:.85rem;color:var(--muted);margin:0 0 4px;display:flex;justify-content:space-between;gap:12px}
-.map svg{width:100%;height:auto;display:block}
-.map .node{cursor:pointer}
-.map .node circle{transition:transform .2s ease;transform-box:fill-box;transform-origin:center}
-.map .node:hover circle,.map .node:focus-visible circle{transform:scale(1.08)}
-.map .node:focus{outline:none}
-.map .node:focus-visible circle{stroke:var(--gold);stroke-width:3}
-.map text{font-family:var(--sans)}
-.map-note{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin:6px 0 0}
+/* tabs */
+.tabs{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--white);z-index:5}
+.tabs ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs ul::-webkit-scrollbar{display:none}
+.tabs a{display:block;padding:14px 14px 12px;color:var(--grey);font-weight:600;font-size:15px;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs a:hover{color:var(--ink);text-decoration:none}
+.tabs a[aria-current="true"]{color:var(--blue);border-bottom-color:var(--blue)}
 
-/* phd banner */
-.phd{margin:8px 0 0}
-.phd .box{border:1px solid var(--gold);background:var(--gold-soft);border-radius:10px;padding:26px 30px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
-.phd h2{font-size:1.5rem;font-weight:500;margin:0 0 6px}
-.phd p{margin:0;max-width:68ch}
-.phd .actions{display:flex;flex-direction:column;gap:8px;font-family:var(--sans);font-size:.92rem}
-.btn{display:inline-block;text-align:center;text-decoration:none;padding:9px 18px;border-radius:6px;font-weight:500}
-.btn.primary{background:var(--ink);color:var(--paper)}
-.btn.ghost{border:1px solid var(--ink);color:var(--ink)}
+/* panels */
+main{padding:36px 0 20px}
+.panel{margin-bottom:48px}
+.js .panel{display:none;margin-bottom:0}
+.js .panel.active{display:block}
+h2{font-size:24px;margin:0 0 16px;font-weight:700}
+h3{font-size:18px;margin:28px 0 10px;font-weight:700;color:var(--blue)}
+h2 + h3{margin-top:0}
+p{margin:0 0 14px;max-width:760px}
 
-/* sections */
-section.block{padding:72px 0 8px}
-.block .wrap{display:grid;grid-template-columns:220px 1fr;gap:40px}
-.block h2.side{font-size:1.7rem;font-weight:500;line-height:1.15;margin:0;position:sticky;top:84px;align-self:start;letter-spacing:-.01em}
-.block h2.side small{display:block;font-family:var(--sans);font-size:.85rem;color:var(--muted);font-weight:400;margin-top:8px;letter-spacing:0}
-.prose p{margin:0 0 1em;max-width:68ch}
-h3{font-size:1.3rem;font-weight:500;margin:0 0 4px}
+.interests{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 8px}
+.interest{border:1px solid var(--line);border-top:3px solid var(--blue);padding:14px 16px}
+.interest h4{margin:0 0 4px;font-size:17px}
+.interest p{margin:0;font-size:15.5px;color:var(--grey)}
+.other{color:var(--grey);font-size:16px}
 
-/* areas */
-.umbrella{margin-bottom:28px}
-.umbrella > h3{font-family:var(--sans);font-size:.95rem;font-weight:600;margin-bottom:12px}
-.umbrella.math > h3{color:var(--violet)}
-.umbrella.edu > h3{color:var(--edu)}
-.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
-.area{padding:16px 18px 18px 0;border-bottom:1px solid var(--line)}
-.area + .area{padding-left:18px;border-left:1px solid var(--line)}
-.area h4{font-size:1.08rem;font-weight:600;margin:0 0 6px;line-height:1.3}
-.area p{font-size:.98rem;margin:0 0 10px;color:var(--muted)}
-.area button{font-family:var(--sans);font-size:.84rem;background:none;border:0;padding:0;color:var(--violet);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.edu .area button{color:var(--edu)}
+ol.pubs{margin:0;padding-left:22px}
+ol.pubs li{margin:0 0 12px;padding-left:4px}
+ol.pubs em{font-style:italic}
+.note{color:var(--grey);font-size:15px}
+.count{font-weight:400;color:var(--grey);font-size:15px}
 
-/* stats line */
-.tally{font-family:var(--sans);font-size:.95rem;color:var(--muted);margin:0 0 22px;max-width:70ch}
-.tally b{color:var(--ink);font-weight:600}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rows li:first-child{border-top:1px solid var(--line)}
+.rows .when{color:var(--grey);font-size:15px}
+.rows b{display:block}
+.rows .org{color:var(--ink)}
+.rows .more{color:var(--grey);font-size:15.5px;margin-top:4px}
 
-/* filters */
-.filters{display:flex;flex-direction:column;gap:10px;margin-bottom:26px;font-family:var(--sans)}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font:inherit;font-size:.84rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:5px 12px;border-radius:999px;cursor:pointer}
-.chip:hover{border-color:var(--muted)}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.chip .n{opacity:.6;margin-left:4px}
-.filter-label{font-size:.8rem;color:var(--muted);margin-right:4px;align-self:center}
-.search{font:inherit;font-size:.9rem;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);width:100%;max-width:360px}
+ul.simple{margin:0;padding-left:20px}
+ul.simple li{margin:0 0 8px}
+ul.simple .sub{color:var(--grey)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px}
 
-.pub-group{margin-bottom:34px}
-.pub-group h3{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:4px}
-.pub-group h3 .count{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-weight:400}
-.pub-group h3 .dot{width:10px;height:10px;border-radius:50%;flex:none;align-self:center}
-.pub-group .desc{font-size:.95rem;color:var(--muted);margin:6px 0 8px}
-.publist{list-style:none;margin:0;padding:0}
-.pub{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
-.pub-year{font-family:var(--sans);font-size:.85rem;color:var(--muted);padding-top:4px}
-.pub-title{font-weight:500;margin:0;line-height:1.4}
-.pub-authors{font-family:var(--sans);font-size:.88rem;color:var(--muted);margin:4px 0 0}
-.pub-authors strong{color:var(--ink);font-weight:600}
-.pub-venue{font-size:.98rem;margin:2px 0 0}
-.pub-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font-family:var(--sans);font-size:.76rem}
-.badge{padding:2px 8px;border-radius:4px;background:var(--violet-soft);color:var(--violet)}
-.badge.t-talk,.badge.t-thesis,.badge.t-expository{background:var(--line);color:var(--muted)}
-.badge.t-patent,.badge.t-book,.badge.t-edited{background:var(--gold-soft);color:var(--gold)}
-.badge.t-preprint{background:transparent;border:1px dashed var(--muted);color:var(--muted)}
-.also{color:var(--muted);padding:2px 0}
-.empty{font-family:var(--sans);color:var(--muted);padding:20px 0}
-.empty button{font:inherit;color:var(--violet);background:none;border:0;cursor:pointer;text-decoration:underline;padding:0}
+footer{border-top:1px solid var(--line);padding:22px 0 36px;font-size:14px;color:var(--grey)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--grey)}
 
-/* timeline */
-.timeline{list-style:none;margin:0;padding:0}
-.timeline li{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
-.timeline .when{font-family:var(--sans);font-size:.88rem;color:var(--muted);padding-top:3px}
-.timeline h3{font-size:1.15rem;font-weight:600}
-.timeline .org{margin:0;font-style:italic}
-.timeline .detail{margin:6px 0 0;font-size:1rem;color:var(--muted);max-width:64ch}
-.now{display:inline-block;font-family:var(--sans);font-size:.72rem;background:var(--edu-soft);color:var(--edu);padding:1px 7px;border-radius:4px;margin-left:6px;vertical-align:middle;font-style:normal}
-
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px 36px}
-.plain{list-style:none;margin:0;padding:0}
-.plain li{padding:10px 0;border-bottom:1px solid var(--line);font-size:1rem}
-.plain li span{display:block;font-family:var(--sans);font-size:.84rem;color:var(--muted)}
-.sub{font-family:var(--sans);font-size:.95rem;font-weight:600;margin:28px 0 6px}
-.sub:first-child{margin-top:0}
-
-.contact{font-size:1.2rem}
-.contact p{margin:0 0 8px}
-footer{border-top:1px solid var(--line);margin-top:80px;padding:28px 0 40px;font-family:var(--sans);font-size:.84rem;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
-footer a{color:var(--muted)}
-
-@media (max-width:900px){
-  .hero .wrap{grid-template-columns:1fr;gap:36px}
-  .block .wrap{grid-template-columns:1fr;gap:18px}
-  .block h2.side{position:static}
-  .areas{grid-template-columns:1fr}
-  .area + .area{padding-left:0;border-left:0}
-  .phd .box{grid-template-columns:1fr}
-  .phd .actions{flex-direction:row;flex-wrap:wrap}
-  .cols{grid-template-columns:1fr}
-}
-@media (max-width:560px){
-  .wrap{padding:0 18px}
-  .who{flex-direction:column}
-  .portrait{width:112px;height:136px}
-  .nav .brand{display:none}
-  .nav ul{margin-left:0}
-  .timeline li{grid-template-columns:1fr;gap:4px}
-  .pub{grid-template-columns:1fr;gap:2px}
+@media (max-width:760px){
+  .profile .wrap{grid-template-columns:1fr;gap:20px}
+  .photo{width:150px;height:180px}
+  h1{font-size:30px}
+  .interests,.two{grid-template-columns:1fr}
+  .rows li{grid-template-columns:1fr;gap:2px}
+  .topbar .mail{display:none}
+  .wrap{padding:0 16px}
 }
 </style>
 </head>
 <body>
 
-<nav class="nav" aria-label="Main">
+<header class="topbar">
   <div class="wrap">
-    <a class="brand" href="#top">Ruhit Bardhan</a>
-    <ul>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#teaching">Teaching</a></li>
-      <li><a href="#talks">Talks</a></li>
-      <li><a href="#service">Service</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+    <a class="name" href="#">Ruhit Bardhan</a>
+    <a class="mail" href="mailto:ruhitmbardhan@gmail.com">ruhitmbardhan@gmail.com</a>
   </div>
-</nav>
+</header>
 
-<header class="hero" id="top">
+<section class="profile">
   <div class="wrap">
+    <div class="photo" id="photo">
+      <img src="IMG_1305.jpg" alt="Ruhit Bardhan" onerror="this.remove();document.getElementById('photo').textContent='RB'">
+    </div>
     <div>
-      <div class="who">
-        <div class="portrait" id="portrait">
-          <img src="5481e25c-a00c-4ee7-b653-82e8bd4a8c82.jpeg" alt="Portrait of Ruhit Bardhan" onerror="this.remove();document.getElementById('portrait').textContent='RB'">
-        </div>
-        <div>
-          <h1>Ruhit Bardhan</h1>
-          <p class="role"><b>Academic Associate, Operations Management</b><br>Indian School of Business<br>M.Sc. (Mathematics), M.Ed.</p>
-        </div>
-      </div>
-      <p class="lede">I study how mathematics can reason under uncertainty, and how people come to learn it — from neutrosophic decision models and hypergraph spectra to India’s indigenous counting systems.</p>
-      <div class="profiles">
-        <a class="cv" href="https://drive.google.com/drive/folders/1-jIdbkk4rQtgx1xmrkELcM54rw8iXZBq" target="_blank" rel="noopener">Download CV</a>
+      <h1>Ruhit Bardhan</h1>
+      <p class="designation">Academic Associate, Operations Management</p>
+      <p class="quals">M.Sc. (Mathematics), M.Ed.</p>
+      <ul class="details">
+        <li><span>Email</span><a href="mailto:ruhitmbardhan@gmail.com">ruhitmbardhan@gmail.com</a></li>
+        <li><span>Location</span>SAS Nagar, Punjab, India</li>
+      </ul>
+      <div class="links">
+        <a class="cv" href="https://drive.google.com/drive/folders/1-jIdbkk4rQtgx1xmrkELcM54rw8iXZBq" target="_blank" rel="noopener">Curriculum Vitae</a>
         <a href="https://scholar.google.com/citations?user=I8dN0ZsAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
         <a href="https://www.scopus.com/authid/detail.uri?authorId=60105954400" target="_blank" rel="noopener">Scopus</a>
         <a href="https://orcid.org/0000-0002-6170-4816" target="_blank" rel="noopener">ORCID</a>
         <a href="https://www.researchgate.net/profile/Ruhit-Bardhan" target="_blank" rel="noopener">ResearchGate</a>
         <a href="https://www.linkedin.com/in/ruhit-bardhan/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
-    </div>
-
-    <figure class="map" aria-labelledby="map-cap">
-      <p class="map-head"><span id="map-cap">How my research areas connect</span><span>Select an area</span></p>
-      <svg id="map" viewBox="0 0 520 380" role="group" aria-label="Research areas as a network. Larger circles mean more work; lines show shared publications."></svg>
-      <p class="map-note">Circle size reflects the amount of work in each area; a line means at least one publication spans both.</p>
-    </figure>
-  </div>
-</header>
-
-<section class="phd" aria-labelledby="phd-h">
-  <div class="wrap">
-    <div class="box">
-      <div>
-        <h2 id="phd-h">Open to doctoral positions</h2>
-        <p>I’m looking for a PhD where soft computing meets learning: neutrosophic and fuzzy models of cognition and assessment, spectral methods on higher-order (super)hypergraphs, and culturally grounded mathematics education. I bring nine journal articles, eight book chapters, and three years of field and statistical research experience.</p>
-      </div>
-      <div class="actions">
-        <a class="btn primary" href="mailto:ruhitmbardhan@gmail.com?subject=PhD%20opportunity">Email me</a>
-        <a class="btn ghost" href="https://drive.google.com/drive/folders/1-jIdbkk4rQtgx1xmrkELcM54rw8iXZBq" target="_blank" rel="noopener">View CV</a>
+      <div class="seeking">
+        <strong>Seeking PhD opportunities</strong> in learning analytics, Education 5.0, ethnomathematics and decision science.
+        I welcome conversations with prospective supervisors – <a href="mailto:ruhitmbardhan@gmail.com?subject=PhD%20opportunity">write to me</a>.
       </div>
     </div>
   </div>
 </section>
 
-<section class="block" id="about" aria-labelledby="about-h">
+<nav class="tabs" aria-label="Profile sections">
   <div class="wrap">
-    <h2 class="side" id="about-h">About</h2>
-    <div class="prose">
-      <p>I work at the meeting point of mathematics and mathematics education. On the mathematical side, I build decision models that handle truth, falsity and indeterminacy separately, and study Laplacians on higher-order hypergraphs. On the educational side, I examine what students bring to the classroom — anxiety, self-efficacy, cultural ways of counting — and how analytics and AI can respond to it.</p>
-      <p>I completed an integrated M.Sc.M.Ed. in Mathematics at the Indian Institute of Teacher Education, Gandhinagar, after a B.Sc.B.Ed. at Tripura University. From 2023 to 2025 I worked as a remote pre-doctoral researcher with Prof. Milton Rosa and Prof. Daniel C. Orey at the Universidade Federal de Ouro Preto, Brazil, on ethnomathematics in India. I now support teaching in operations and supply chain management at the Indian School of Business.</p>
-      <p>My working philosophy is the three Cs: collaboration, creativity and contribution.</p>
+    <ul>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#research">Research Interests</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#talks">Talks &amp; Service</a></li>
+      <li><a href="#education">Education</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section class="panel" id="overview">
+  <h2>Overview</h2>
+  <p>Ruhit Bardhan works at the intersection of mathematics and mathematics education. His research asks how learners think, feel and decide while learning mathematics, and how data, AI and culturally rooted knowledge can make that learning more equitable. He models learner cognition, anxiety and assessment under uncertainty using neutrosophic and fuzzy methods, and studies the indigenous counting systems of India and their place in today’s classrooms.</p>
+  <p>He holds an integrated M.Sc.M.Ed. in Mathematics from the Indian Institute of Teacher Education, Gandhinagar, and an integrated B.Sc.B.Ed. in Mathematics from Tripura University. From 2023 to 2025 he was a remote pre-doctoral researcher with Prof. Milton Rosa and Prof. Daniel C. Orey at the Universidade Federal de Ouro Preto, Brazil, working on ethnomathematics in India. He has also worked on large-scale field and statistical studies with the Indian Institute of Public Administration, New Delhi.</p>
+  <p>Because of this interdisciplinary training, his work also extends to spectral hypergraph theory and bi-complex analysis. He has published nine journal articles and eight book chapters, authored or edited three books, filed one patent application and reviewed 25 manuscripts.</p>
+  <p>His working philosophy is the three Cs: collaboration, creativity and contribution.</p>
+</section>
+
+<section class="panel" id="research">
+  <h2>Research Interests</h2>
+  <h3>Primary areas (PhD focus)</h3>
+  <div class="interests">
+    <div class="interest">
+      <h4>Learning Analytics</h4>
+      <p>Modelling cognition, mathematics anxiety, self-efficacy and assessment data to understand and support learners.</p>
+    </div>
+    <div class="interest">
+      <h4>Education 5.0</h4>
+      <p>Human-centred learning with AI: agency and cognition in human–AI ecosystems, and generative tools for abstract mathematics.</p>
+    </div>
+    <div class="interest">
+      <h4>Ethnomathematics</h4>
+      <p>Indigenous counting systems of India, ethnomodelling and culturally grounded mathematics teaching.</p>
+    </div>
+    <div class="interest">
+      <h4>Decision Science</h4>
+      <p>Neutrosophic and fuzzy multi-criteria decision models (TOPSIS, soft relations) for decisions under indeterminacy.</p>
     </div>
   </div>
+  <h3>Other areas of exposure</h3>
+  <p class="other">Spectral and applied graph theory (Laplacians of higher-order super hypergraphs); bi-complex analysis and number theory; mathematics curriculum, pedagogy and education policy.</p>
 </section>
 
-<section class="block" id="research" aria-labelledby="research-h">
-  <div class="wrap">
-    <h2 class="side" id="research-h">Research areas<small>Six threads in two fields</small></h2>
-    <div id="areas"></div>
-  </div>
+<section class="panel" id="publications">
+  <h2>Publications</h2>
+  <p class="note">Author names in bold indicate Ruhit Bardhan.</p>
+
+  <h3>Journal Articles <span class="count">(9)</span></h3>
+  <ol class="pubs">
+    <li><b>Bardhan, R.</b>, Das, S., Ganati, G. A., Tolasa, F. T., &amp; Alsarhan, A. (2026). Agency, cognition and mathematical learning in agentic human–AI ecosystems. <em>F1000Research</em>, 15, 1652.</li>
+    <li><b>Bardhan, R.</b>, &amp; Ghosh, R. (2026). Evaluation of digital evidence reliability using neutrosophic TOPSIS: an Indian cyber-law perspective. <em>Boletim da Sociedade Paranaense de Matemática</em>, 44, 1–11.</li>
+    <li>Uchat, P., <b>Bardhan, R.</b>, &amp; Das, S. (2026). Nonlinear p-Laplacians on higher-order super hypergraphs and their spectral properties. <em>Boletim da Sociedade Paranaense de Matemática</em>, 44, 1–8.</li>
+    <li><b>Bardhan, R.</b>, Chauhan, D., &amp; Sahni, M. (2025). A neutrosophic TOPSIS framework for multi-criteria selection of functionally graded materials. <em>Procedia Structural Integrity</em>, 72, 507–519.</li>
+    <li><b>Bardhan, R.</b>, Uchat, P., Das, S., &amp; Das, A. K. (2025). CogniSkillNet: a multi-domain cognitive skill–task network for criterion-referenced assessment. <em>Journal of Dalian University of Technology</em>, 32(12), 1925–1932.</li>
+    <li><b>Bardhan, R.</b>, Orey, D. C., &amp; Rosa, M. (2025). Indigenous counting systems of India and their impact on numerical cognition. <em>PARADIGMA</em>, 46(2), 1–23.</li>
+    <li>Das, S., Mallik, R., Shil, B., <b>Bardhan, R.</b>, &amp; Das, A. K. (2025). The impact of management of interactive learning environments on mathematical proficiency: a neutrosophic overview. <em>Boletim da Sociedade Paranaense de Matemática</em>, 43, 1–8.</li>
+    <li><b>Bardhan, R.</b>, Prasad, R., &amp; Debnath, U. (2025). Teacher perceptions and challenges in implementing the Vidyajyoti scheme in Tripura. <em>Towards Excellence</em>, 17(3), 374–386.</li>
+    <li><b>Bardhan, R.</b> (2024). Pedagogical framework on the integration of Platonic solids in the 2020 STEM curriculum. <em>Towards Excellence</em>, 16(3), 227–236.</li>
+  </ol>
+
+  <h3>Books <span class="count">(3)</span></h3>
+  <ol class="pubs">
+    <li><b>Bardhan, R.</b>, Das, S., &amp; Smarandache, F. (2026). <em>Neutrosophic Approaches for Investigating Educational Challenges</em>. NSIA Publishing House, USA–Ecuador. ISBN 978-1-59973-847-5.</li>
+    <li><b>Bardhan, R.</b>, &amp; Acharya, K. (Eds.) (2025). <em>Reimagining Higher Education with AI</em>. Krishna Publication House. ISBN 978-81-977736-6-2.</li>
+    <li>Chauhan, D., <b>Bardhan, R.</b>, &amp; Sahni, M. (Eds.) (2025). <em>Mathematics Education in the Era of Education 4.0</em>. KBD Publication, New Delhi. ISBN 978-81-988586-9-6.</li>
+  </ol>
+
+  <h3>Book Chapters <span class="count">(8)</span></h3>
+  <ol class="pubs">
+    <li><b>Bardhan, R.</b>, Chauhan, D., Sahni, M., &amp; Das, A. K. (2026). Modeling uncertainty in decision systems using neutrosophic logic and blockchain-based traceability. In <em>Mathematical and Fuzzy Methodologies for Decision Making, Management, and Engineering</em> (pp. 160–174). CRC Press.</li>
+    <li><b>Bardhan, R.</b>, &amp; Debnath, U. (2026). Blending digital pedagogy and ethnomathematics for advancing education for sustainable development. In <em>Reimagining Progress: Education, Economy, and Ecology for Sustainable Development</em>. CRC Press.</li>
+    <li>Das, A. K., Gupta, N., Asare, E. A., Fujita, T., Patra, S., &amp; <b>Bardhan, R.</b> (2026). Fuzzy logic-driven governance models for responsible AI adoption in India’s legal and cybersecurity ecosystem. In <em>AI Transformations in Global Legal Systems</em> (pp. 301–354). IGI Global.</li>
+    <li><b>Bardhan, R.</b>, Thakkar, M., &amp; Pramanik, S. (2026). A neutrosophic framework for learning analytics under uncertainty in digital education. In <em>New Trends in Neutrosophic Theory and Applications, Vol. 5</em> (pp. 26–35). NSIA Publishing House.</li>
+    <li><b>Bardhan, R.</b>, Rosa, M., &amp; Orey, D. C. (2025). Comparative effectiveness of ethnomodelling and conventional approaches in mathematics education. In <em>Polysemic Interactions of Ethnomathematics as Program</em> (pp. 129–152). LF Editorial, São Paulo.</li>
+    <li><b>Bardhan, R.</b>, Das, S., Mallik, R., Uchat, P., &amp; Pramanik, S. (2025). Quantifying uncertainty in pre-PhD anxiety with a neutrosophic perspective on research aspirants. In <em>New Trends in Neutrosophic Theory and Applications, Vol. 4</em> (pp. 133–143). NSIA Publishing House.</li>
+    <li>Pustry, R. N., &amp; <b>Bardhan, R.</b> (2025). Improving accessibility to abstract mathematical concepts using generative multimodal explanations. In <em>Mathematics Education in the Era of Education 4.0, Vol. 1</em> (pp. 187–199). KBD Publication.</li>
+    <li><b>Bardhan, R.</b> (2025). Hands-on application of trigonometry to determine heights with shadows. In <em>Zero Budget Science Practical</em> (pp. 24–27). IITE Gandhinagar.</li>
+  </ol>
+
+  <h3>Conference Papers</h3>
+  <ol class="pubs">
+    <li>Das, A. K., Gupta, N., Das, R., Korkmaz, E., <b>Bardhan, R.</b>, Chowdhury, A. B., &amp; Das, S. (2026). An advanced approach to weighted neutrosophic soft relations for multi-criteria decision-making: apartment selection, macroeconomic policy evaluation and water quality assessment. ICMSC-2025, in <em>Boletim da Sociedade Paranaense de Matemática</em>, 44, 1–27.</li>
+    <li><b>Bardhan, R.</b>, &amp; Roy, P. (2022). The role of National Education Policy 2020 in developing interest in mathematical technology. <em>NSTEP of NEP 2020</em>, IASE &amp; SCERT Tripura.</li>
+  </ol>
+
+  <h3>Under Review</h3>
+  <ol class="pubs">
+    <li><b>Bardhan, R.</b>, Uchat, P., Das, A. K., Das, S., &amp; Fujita, T. Algebraic properties and Laplacians of higher-order super hypergraphs. <em>Montes Taurus Journal of Pure and Applied Mathematics</em> (second round of review).</li>
+  </ol>
+
+  <h3>Patent</h3>
+  <ol class="pubs">
+    <li><b>Bardhan, R.</b>, &amp; Uchat, P. IoT-based mathematical equation analysing device. Indian Patent Office, Application No. 470074-001, filed August 2025 (under process).</li>
+  </ol>
+
+  <h3>Dissertations</h3>
+  <ol class="pubs">
+    <li>Mathematical anxiety, need for cognition and general self-efficacy as predictors of mathematics level selection among CBSE students. M.Ed. dissertation, Indian Institute of Teacher Education, 2026.</li>
+    <li>Algebra of bi-complex numbers. M.Sc. dissertation, Indian Institute of Teacher Education, 2026.</li>
+    <li>A study on certain Diophantine equations and its application in the field of traffic network. B.Sc. dissertation, Tripura University, 2023.</li>
+  </ol>
+
+  <h3>Conference Presentations</h3>
+  <ol class="pubs">
+    <li>Tauberian theorems for Cesàro summability in bi-complex number space. Global Assembly for Mathematical Modelling and Analysis, ICFAI Tripura, 2025.</li>
+    <li>Cesàro summable sequences of bi-complex numbers. International Conference on Nonlinear Analysis and Applications, ADBU Assam, 2023.</li>
+    <li>Participation of women students in higher education in the mathematical sciences in Tripura. NSRGIWCD, Tripura University, 2023.</li>
+  </ol>
+
+  <h3>Expository Articles</h3>
+  <ol class="pubs">
+    <li>Mathematical frameworks for quantum innovation across disciplines. <em>Bulletin of Tripura Mathematical Society</em>, 45, 22–24 (2025).</li>
+    <li>Representational modes and graphical representation of bi-complex numbers. <em>Bulletin of Tripura Mathematical Society</em>, 44, 38–45 (2024).</li>
+    <li>Nature’s own golden ratio: a real-life application. <em>Bulletin of Tripura Mathematical Society</em>, 42, 39–41 (2022).</li>
+  </ol>
 </section>
 
-<section class="block" id="publications" aria-labelledby="pubs-h">
-  <div class="wrap">
-    <h2 class="side" id="pubs-h">Publications<small>Grouped by research area</small></h2>
+<section class="panel" id="experience">
+  <h2>Experience</h2>
+  <ul class="rows">
+    <li><div class="when">Sept 2026 – present</div><div><b>Academic Associate, Operations Management</b><span class="org">Indian School of Business</span></div></li>
+    <li><div class="when">Apr – Sept 2026</div><div><b>Research Associate</b><span class="org">Indian Institute of Teacher Education, Gandhinagar</span></div></li>
+    <li><div class="when">Nov 2023 – Jun 2025</div><div><b>Pre-doctoral Researcher (remote)</b><span class="org">Departamento de Educação Matemática, Universidade Federal de Ouro Preto, Brazil</span><div class="more">With Prof. Milton Rosa and Prof. Daniel C. Orey on “Mathematics Through Diverse Lenses: Ethnomathematics in India and its Development”.</div></div></li>
+    <li><div class="when">Jan – Jun 2024</div><div><b>Statistical Assistant</b><span class="org">Indian Institute of Public Administration, New Delhi</span><div class="more">Impact assessment of Bhoomi Samman districts for the Department of Land Resources, Ministry of Rural Development. Collected data with SurveyCTO, cleaned and validated data from about 5,000 respondents, and prepared statistical tables for official reporting.</div></div></li>
+    <li><div class="when">Jun 2021 – Mar 2023</div><div><b>Field Investigator</b><span class="org">Indian Institute of Public Administration</span><div class="more">Forest Rights Act, 2006: an assessment of ground reality in seven Indian states, funded by the National Human Rights Commission.</div></div></li>
+  </ul>
+</section>
+
+<section class="panel" id="teaching">
+  <h2>Teaching</h2>
+  <h3>Teaching Assistant, Indian School of Business (2026)</h3>
+  <ul class="simple">
+    <li>Supply Chain &amp; Strategy Management <span class="sub">– AMPOS, Term 3, with Prof. Amar Sapra</span></li>
+    <li>A/B Testing and Tech Product Experimentation <span class="sub">– PGPM, Term 5, with Dr. Aruna Rajan</span></li>
+    <li>Logistics &amp; Supply Chain Management <span class="sub">– PGPM, Term 4, with Prof. Subodha Kumar</span></li>
+  </ul>
+  <h3>Teaching Assistant, Central Institute of Education, University of Delhi (Fall 2025)</h3>
+  <ul class="simple">
+    <li>Inclusive School <span class="sub">– B.Ed. Semester I</span></li>
+    <li>Evolution of Indian Education <span class="sub">– ITEP Semester I</span></li>
+  </ul>
+  <h3>Mentoring and Outreach</h3>
+  <ul class="simple">
+    <li>Mentor, Init-Math 2023 summer school (linear algebra, analysis and group theory) <span class="sub">– MTTS Trust, funded by NBHM; ICFAI University</span></li>
+    <li>Eight open video lectures on number theory and cryptography on YouTube <span class="sub">– about 1,100 subscribers</span></li>
+  </ul>
+</section>
+
+<section class="panel" id="talks">
+  <h2>Talks &amp; Service</h2>
+  <div class="two">
     <div>
-      <p class="tally" id="tally"></p>
-      <div class="filters">
-        <div class="chips" id="area-chips" role="group" aria-label="Filter by research area"></div>
-        <div class="chips" id="type-chips" role="group" aria-label="Filter by publication type"></div>
-        <input class="search" id="q" type="search" placeholder="Search titles, venues or co-authors" aria-label="Search publications">
-      </div>
-      <div id="pubs" aria-live="polite"></div>
+      <h3>Invited Talk and Media</h3>
+      <ul class="simple">
+        <li>Indigenous tribal education systems and their relevance today <span class="sub">– Invited speaker, All India Radio (Akashvani), Ahmedabad, 2026</span></li>
+        <li>Release of the Mathematics Education Framework in the Era of Education 4.0 <span class="sub">– Front-page coverage, North East Colors; Lok Bhawan, Tripura</span></li>
+        <li>Contributions to mathematics education on National Mathematics Day <span class="sub">– The Tripura Times</span></li>
+      </ul>
+      <h3>Editorial and Review</h3>
+      <ul class="simple">
+        <li>Editorial Board Member, Bulletin of Tripura Mathematical Society <span class="sub">– 2026–27</span></li>
+        <li>Reviewer of 25 manuscripts <span class="sub">– Journal of Advances in Mathematics and Computer Science; Asian Research Journal of Mathematics; Decision Making and Analysis; African Educational Research Journal; IGI Global edited volumes; and others</span></li>
+      </ul>
+      <h3>Awards</h3>
+      <ul class="simple">
+        <li>Best Presentation Award, Science Manthan 2025, CHARUSAT <span class="sub">– working model on the Fundamental Theorem of Calculus</span></li>
+        <li>Third position, TUET national test, Tripura University, 2019</li>
+      </ul>
+      <h3>Memberships</h3>
+      <p>American Mathematical Society; American Psychological Association; ISFSEA; IAENG; Tripura Mathematical Society.</p>
     </div>
-  </div>
-</section>
-
-<section class="block" id="experience" aria-labelledby="exp-h">
-  <div class="wrap">
-    <h2 class="side" id="exp-h">Research &amp; professional experience</h2>
-    <ol class="timeline">
-      <li><div class="when">Sept 2026 – present</div><div><h3>Academic Associate, Operations Management <span class="now">Current</span></h3><p class="org">Indian School of Business</p></div></li>
-      <li><div class="when">Apr – Sept 2026</div><div><h3>Research Associate</h3><p class="org">Indian Institute of Teacher Education, Gandhinagar</p></div></li>
-      <li><div class="when">Nov 2023 – Jun 2025</div><div><h3>Pre-doctoral Researcher (remote)</h3><p class="org">Departamento de Educação Matemática, Universidade Federal de Ouro Preto, Brazil</p><p class="detail">With Prof. Milton Rosa and Prof. Daniel C. Orey on “Mathematics Through Diverse Lenses: Ethnomathematics in India and its Development”.</p></div></li>
-      <li><div class="when">Jan – Jun 2024</div><div><h3>Statistical Assistant</h3><p class="org">Indian Institute of Public Administration, New Delhi</p><p class="detail">Impact assessment of Bhoomi Samman districts for the Department of Land Resources, Ministry of Rural Development. Collected data with SurveyCTO, validated and cleaned a dataset of about 5,000 respondents, and prepared statistical tables for official reporting.</p></div></li>
-      <li><div class="when">Jun 2021 – Mar 2023</div><div><h3>Field Investigator</h3><p class="org">Indian Institute of Public Administration</p><p class="detail">Forest Rights Act, 2006: an assessment of ground reality in seven Indian states, funded by the National Human Rights Commission.</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="block" id="teaching" aria-labelledby="teach-h">
-  <div class="wrap">
-    <h2 class="side" id="teach-h">Teaching &amp; mentoring</h2>
     <div>
-      <p class="sub">Teaching Assistant, Indian School of Business (2026)</p>
-      <ul class="plain">
-        <li>Supply Chain &amp; Strategy Management<span>AMPOS, Term 3, with Prof. Amar Sapra</span></li>
-        <li>A/B Testing and Tech Product Experimentation<span>PGPM, Term 5, with Dr. Aruna Rajan</span></li>
-        <li>Logistics &amp; Supply Chain Management<span>PGPM, Term 4, with Prof. Subodha Kumar</span></li>
+      <h3>Schools and Workshops</h3>
+      <ul class="simple">
+        <li>Teacher’s Enrichment Workshop: Multivariable Analysis &amp; Linear Algebra <span class="sub">– National Centre for Mathematics (IIT Bombay &amp; TIFR), 2025</span></li>
+        <li>Preliminary Arizona Winter School: symmetries of root systems and local fields <span class="sub">– University of Arizona, 2024</span></li>
+        <li>Research-based curriculum symposium <span class="sub">– HBCSE, TIFR Mumbai, 2024</span></li>
+        <li>Number Theory and Cryptography <span class="sub">– NIT Jamshedpur, 2024</span></li>
+        <li>Mathematical Concepts in the Sciences and Humanities <span class="sub">– Max Planck Institute for Mathematics in the Sciences, 2022</span></li>
+        <li>Mathematics Training and Talent Search, Level 1 <span class="sub">– IISER Thiruvananthapuram, 2022</span></li>
       </ul>
-      <p class="sub">Teaching Assistant, Central Institute of Education, University of Delhi (Fall 2025)</p>
-      <ul class="plain">
-        <li>Inclusive School<span>B.Ed. semester I</span></li>
-        <li>Evolution of Indian Education<span>ITEP semester I</span></li>
+      <h3>Collaborators and Mentors</h3>
+      <ul class="simple">
+        <li>Prof. Milton Rosa <span class="sub">– Universidade Federal de Ouro Preto, Brazil</span></li>
+        <li>Prof. Daniel C. Orey <span class="sub">– Universidade Federal de Ouro Preto, Brazil</span></li>
+        <li>Prof. Florentin Smarandache <span class="sub">– University of New Mexico, USA</span></li>
+        <li>Prof. Surapati Pramanik <span class="sub">– West Bengal, India</span></li>
+        <li>Prof. Binod Chandra Tripathy <span class="sub">– Tripura University, India</span></li>
+        <li>Prof. Debarshi Mukherjee <span class="sub">– New Delhi, India</span></li>
+        <li>Dr. Paras D. Uchat <span class="sub">– Indian Institute of Teacher Education, Gandhinagar</span></li>
+        <li>Dr. Suman Das <span class="sub">– National Institute of Technology Calicut</span></li>
       </ul>
-      <p class="sub">Mentoring and outreach</p>
-      <ul class="plain">
-        <li>Mentor, Init-Math 2023 summer school<span>Linear algebra, analysis and group theory; MTTS Trust, funded by NBHM; ICFAI University</span></li>
-        <li>Open video lectures on number theory and cryptography<span>Eight lectures on YouTube for about 1,100 subscribers</span></li>
+      <h3>Responsibilities</h3>
+      <ul class="simple">
+        <li>Member, Central Committee, Student Startup and Innovation Policy Cell <span class="sub">– IITE Gandhinagar, 2026 – present</span></li>
+        <li>In-charge, Student Activity Cell <span class="sub">– Tripura University, 2021–23</span></li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="block" id="talks" aria-labelledby="talks-h">
-  <div class="wrap">
-    <h2 class="side" id="talks-h">Talks, media &amp; schools</h2>
-    <div class="cols">
-      <div>
-        <p class="sub">Invited talk and press</p>
-        <ul class="plain">
-          <li>Indigenous tribal education systems and their relevance today<span>Invited speaker, All India Radio (Akashvani), Ahmedabad, 2026</span></li>
-          <li>Release of the Mathematics Education Framework in the Era of Education 4.0<span>Front-page coverage, North East Colors; Lok Bhawan, Tripura</span></li>
-          <li>Contributions to mathematics education on National Mathematics Day<span>The Tripura Times</span></li>
-        </ul>
-      </div>
-      <div>
-        <p class="sub">Selected schools and workshops</p>
-        <ul class="plain">
-          <li>Teacher’s Enrichment Workshop: Multivariable Analysis &amp; Linear Algebra<span>National Centre for Mathematics (IIT Bombay &amp; TIFR), 2025</span></li>
-          <li>Preliminary Arizona Winter School: symmetries of root systems and local fields<span>University of Arizona, 2024</span></li>
-          <li>Research-based curriculum symposium<span>HBCSE, TIFR Mumbai, 2024</span></li>
-          <li>Number Theory and Cryptography<span>NIT Jamshedpur, 2024</span></li>
-          <li>Mathematical Concepts in the Sciences and Humanities<span>Max Planck Institute for Mathematics in the Sciences, 2022</span></li>
-          <li>Mathematics Training and Talent Search, Level 1<span>IISER Thiruvananthapuram, 2022</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
+<section class="panel" id="education">
+  <h2>Education</h2>
+  <ul class="rows">
+    <li><div class="when">2023 – 2026</div><div><b>Integrated M.Sc.M.Ed. in Mathematics</b><span class="org">Indian Institute of Teacher Education, Gandhinagar</span><div class="more">CGPA 7.27/10. M.Sc. dissertation: Algebra of Bi-complex Numbers. M.Ed. dissertation: Mathematical Anxiety, Need for Cognition and General Self-Efficacy as Predictors of Mathematics Level Selection among CBSE Students.</div></div></li>
+    <li><div class="when">2019 – 2023</div><div><b>Integrated B.Sc.B.Ed. in Mathematics</b><span class="org">Tripura University (A Central University), Agartala</span><div class="more">CGPA 6.85/10. Dissertation: A Study on Certain Diophantine Equations and its Application in the Field of Traffic Network.</div></div></li>
+  </ul>
 </section>
 
-<section class="block" id="service" aria-labelledby="service-h">
-  <div class="wrap">
-    <h2 class="side" id="service-h">Service, awards &amp; collaborators</h2>
-    <div class="cols">
-      <div>
-        <p class="sub">Editorial and review</p>
-        <ul class="plain">
-          <li>Editorial Board Member<span>Bulletin of Tripura Mathematical Society, 2026–27</span></li>
-          <li>Reviewer, 25 manuscripts<span>Journal of Advances in Mathematics and Computer Science; Asian Research Journal of Mathematics; Decision Making and Analysis; African Educational Research Journal; IGI Global edited volumes; and others</span></li>
-        </ul>
-        <p class="sub">Awards</p>
-        <ul class="plain">
-          <li>Best Presentation Award, Science Manthan 2025<span>Working model on the Fundamental Theorem of Calculus, CHARUSAT</span></li>
-          <li>Third position, TUET national test<span>Tripura University, 2019</span></li>
-        </ul>
-        <p class="sub">Memberships</p>
-        <ul class="plain">
-          <li>American Mathematical Society; American Psychological Association; ISFSEA; IAENG; Tripura Mathematical Society</li>
-        </ul>
-      </div>
-      <div>
-        <p class="sub">Collaborators and mentors</p>
-        <ul class="plain">
-          <li>Prof. Milton Rosa<span>Universidade Federal de Ouro Preto, Brazil</span></li>
-          <li>Prof. Daniel C. Orey<span>Universidade Federal de Ouro Preto, Brazil</span></li>
-          <li>Prof. Florentin Smarandache<span>University of New Mexico, USA</span></li>
-          <li>Prof. Surapati Pramanik<span>West Bengal, India</span></li>
-          <li>Prof. Binod Chandra Tripathy<span>Tripura University, India</span></li>
-          <li>Prof. Debarshi Mukherjee<span>New Delhi, India</span></li>
-          <li>Dr. Paras D. Uchat<span>Indian Institute of Teacher Education, Gandhinagar</span></li>
-          <li>Dr. Suman Das<span>National Institute of Technology Calicut</span></li>
-        </ul>
-        <p class="sub">Responsibilities</p>
-        <ul class="plain">
-          <li>Member, Central Committee, Student Startup and Innovation Policy Cell<span>IITE Gandhinagar, 2026 – present</span></li>
-          <li>In-charge, Student Activity Cell<span>Tripura University, 2021–23</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="education" aria-labelledby="edu-h">
-  <div class="wrap">
-    <h2 class="side" id="edu-h">Education</h2>
-    <ol class="timeline">
-      <li><div class="when">2023 – 2026</div><div><h3>Integrated M.Sc.M.Ed. in Mathematics</h3><p class="org">Indian Institute of Teacher Education, Gandhinagar</p><p class="detail">CGPA 7.27/10. M.Sc. dissertation: Algebra of Bi-complex Numbers. M.Ed. dissertation: Mathematical Anxiety, Need for Cognition and General Self-Efficacy as Predictors of Mathematics Level Selection among CBSE Students.</p></div></li>
-      <li><div class="when">2019 – 2023</div><div><h3>Integrated B.Sc.B.Ed. in Mathematics</h3><p class="org">Tripura University (A Central University), Agartala</p><p class="detail">CGPA 6.85/10. Dissertation: A Study on Certain Diophantine Equations and its Application in the Field of Traffic Network.</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="block" id="contact" aria-labelledby="contact-h">
-  <div class="wrap">
-    <h2 class="side" id="contact-h">Contact</h2>
-    <div class="contact">
-      <p><a href="mailto:ruhitmbardhan@gmail.com">ruhitmbardhan@gmail.com</a></p>
-      <p>SAS Nagar, Punjab, India</p>
-    </div>
-  </div>
-</section>
+</main>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Ruhit Bardhan. Last updated November 2026.</span>
+    <span>© 2026 Ruhit Bardhan · Last updated December 2026</span>
     <span>
       <a href="http://www.freevisitorcounters.com">Free Visitor Counters</a>
       <script type="text/javascript" src="https://www.freevisitorcounters.com/auth.php?id=978a2a63b8d47bfeea2624bf382ddbbcadb8d7ea"></script>
@@ -420,185 +371,27 @@ footer a{color:var(--muted)}
 </footer>
 
 <script>
-const AREAS = {
-  neut:{field:"math",name:"Neutrosophic sets & decision sciences",short:"Neutrosophic & decisions",
-    desc:"Neutrosophic and fuzzy models for decisions under indeterminacy: TOPSIS, soft relations and multi-criteria selection, applied to materials, cyber-law and AI governance."},
-  graph:{field:"math",name:"Spectral & applied graph theory",short:"Graph theory",
-    desc:"Laplacians and spectral properties of higher-order super hypergraphs, and network models of cognitive skills and tasks."},
-  bicx:{field:"math",name:"Bi-complex analysis & number theory",short:"Bi-complex analysis",
-    desc:"Algebra, representation and Cesàro summability of bi-complex sequences, with earlier work on Diophantine equations."},
-  ethno:{field:"edu",name:"Ethnomathematics",short:"Ethnomathematics",
-    desc:"Indigenous counting systems of India, ethnomodelling and culturally grounded mathematics learning."},
-  la:{field:"edu",name:"Learning analytics & AI in education",short:"Learning analytics & AI",
-    desc:"Cognition, anxiety and assessment, modelled under uncertainty; human–AI learning ecosystems."},
-  ped:{field:"edu",name:"Curriculum, pedagogy & policy",short:"Pedagogy & policy",
-    desc:"Curriculum design, hands-on mathematics, and how policy such as NEP 2020 reaches classrooms."}
-};
-const FIELDS = {math:"Mathematics", edu:"Mathematics education"};
-const TYPES = {journal:"Journal article",chapter:"Book chapter",book:"Authored book",edited:"Edited book",conference:"Conference paper",patent:"Patent",preprint:"Under review",thesis:"Dissertation",talk:"Presentation",expository:"Expository"};
-
-const PUBS = [
- {y:2026,t:"journal",a:["la"],title:"Agency, cognition and mathematical learning in agentic human–AI ecosystems",au:"Bardhan, R., Das, S., Ganati, G. A., Tolasa, F. T., & Alsarhan, A.",v:"F1000Research",d:"15, 1652"},
- {y:2026,t:"journal",a:["neut"],title:"Evaluation of digital evidence reliability using neutrosophic TOPSIS: an Indian cyber-law perspective",au:"Bardhan, R., & Ghosh, R.",v:"Boletim da Sociedade Paranaense de Matemática",d:"44, 1–11"},
- {y:2026,t:"journal",a:["graph"],title:"Nonlinear p-Laplacians on higher-order super hypergraphs and their spectral properties",au:"Uchat, P., Bardhan, R., & Das, S.",v:"Boletim da Sociedade Paranaense de Matemática",d:"44, 1–8"},
- {y:2025,t:"journal",a:["neut"],title:"A neutrosophic TOPSIS framework for multi-criteria selection of functionally graded materials",au:"Bardhan, R., Chauhan, D., & Sahni, M.",v:"Procedia Structural Integrity",d:"72, 507–519"},
- {y:2025,t:"journal",a:["la","graph"],title:"CogniSkillNet: a multi-domain cognitive skill–task network for criterion-referenced assessment",au:"Bardhan, R., Uchat, P., Das, S., & Das, A. K.",v:"Journal of Dalian University of Technology",d:"32(12), 1925–1932"},
- {y:2025,t:"journal",a:["ethno"],title:"Indigenous counting systems of India and their impact on numerical cognition",au:"Bardhan, R., Orey, D. C., & Rosa, M.",v:"PARADIGMA",d:"46(2), 1–23"},
- {y:2025,t:"journal",a:["la","neut"],title:"The impact of management of interactive learning environments on mathematical proficiency: a neutrosophic overview",au:"Das, S., Mallik, R., Shil, B., Bardhan, R., & Das, A. K.",v:"Boletim da Sociedade Paranaense de Matemática",d:"43, 1–8"},
- {y:2025,t:"journal",a:["ped"],title:"Teacher perceptions and challenges in implementing the Vidyajyoti scheme in Tripura",au:"Bardhan, R., Prasad, R., & Debnath, U.",v:"Towards Excellence",d:"17(3), 374–386"},
- {y:2024,t:"journal",a:["ped"],title:"Pedagogical framework on the integration of Platonic solids in the 2020 STEM curriculum",au:"Bardhan, R.",v:"Towards Excellence",d:"16(3), 227–236"},
-
- {y:2026,t:"chapter",a:["neut"],title:"Modeling uncertainty in decision systems using neutrosophic logic and blockchain-based traceability",au:"Bardhan, R., Chauhan, D., Sahni, M., & Das, A. K.",v:"Mathematical and Fuzzy Methodologies for Decision Making, Management, and Engineering",d:"CRC Press, 160–174"},
- {y:2026,t:"chapter",a:["ethno","ped"],title:"Blending digital pedagogy and ethnomathematics for advancing education for sustainable development",au:"Bardhan, R., & Debnath, U.",v:"Reimagining Progress: Education, Economy, and Ecology for Sustainable Development",d:"CRC Press"},
- {y:2026,t:"chapter",a:["neut"],title:"Fuzzy logic-driven governance models for responsible AI adoption in India’s legal and cybersecurity ecosystem",au:"Das, A. K., Gupta, N., Asare, E. A., Fujita, T., Patra, S., & Bardhan, R.",v:"AI Transformations in Global Legal Systems",d:"IGI Global, 301–354"},
- {y:2026,t:"chapter",a:["la","neut"],title:"A neutrosophic framework for learning analytics under uncertainty in digital education",au:"Bardhan, R., Thakkar, M., & Pramanik, S.",v:"New Trends in Neutrosophic Theory and Applications, Vol. 5",d:"NSIA Publishing House, 26–35"},
- {y:2025,t:"chapter",a:["ethno"],title:"Comparative effectiveness of ethnomodelling and conventional approaches in mathematics education",au:"Bardhan, R., Rosa, M., & Orey, D. C.",v:"Polysemic Interactions of Ethnomathematics as Program",d:"LF Editorial, São Paulo, 129–152"},
- {y:2025,t:"chapter",a:["la","neut"],title:"Quantifying uncertainty in pre-PhD anxiety with a neutrosophic perspective on research aspirants",au:"Bardhan, R., Das, S., Mallik, R., Uchat, P., & Pramanik, S.",v:"New Trends in Neutrosophic Theory and Applications, Vol. 4",d:"NSIA Publishing House, 133–143"},
- {y:2025,t:"chapter",a:["la"],title:"Improving accessibility to abstract mathematical concepts using generative multimodal explanations",au:"Pustry, R. N., & Bardhan, R.",v:"Mathematics Education in the Era of Education 4.0, Vol. 1",d:"KBD Publication, 187–199"},
- {y:2025,t:"chapter",a:["ped"],title:"Hands-on application of trigonometry to determine heights with shadows",au:"Bardhan, R.",v:"Zero Budget Science Practical",d:"IITE Gandhinagar, 24–27"},
-
- {y:2026,t:"book",a:["neut","la"],title:"Neutrosophic Approaches for Investigating Educational Challenges",au:"Bardhan, R., Das, S., & Smarandache, F.",v:"NSIA Publishing House, USA–Ecuador",d:"ISBN 978-1-59973-847-5"},
- {y:2025,t:"edited",a:["la"],title:"Reimagining Higher Education with AI",au:"Bardhan, R., & Acharya, K. (Eds.)",v:"Krishna Publication House",d:"ISBN 978-81-977736-6-2"},
- {y:2025,t:"edited",a:["ped","la"],title:"Mathematics Education in the Era of Education 4.0",au:"Chauhan, D., Bardhan, R., & Sahni, M. (Eds.)",v:"KBD Publication, New Delhi",d:"ISBN 978-81-988586-9-6"},
-
- {y:2026,t:"conference",a:["neut"],title:"An advanced approach to weighted neutrosophic soft relations for multi-criteria decision-making: apartment selection, macroeconomic policy evaluation and water quality assessment",au:"Das, A. K., Gupta, N., Das, R., Korkmaz, E., Bardhan, R., Chowdhury, A. B., & Das, S.",v:"ICMSC-2025, in Boletim da Sociedade Paranaense de Matemática",d:"44, 1–27"},
- {y:2022,t:"conference",a:["ped"],title:"The role of National Education Policy 2020 in developing interest in mathematical technology",au:"Bardhan, R., & Roy, P.",v:"NSTEP of NEP 2020, IASE & SCERT Tripura",d:""},
-
- {y:2025,t:"preprint",a:["graph"],title:"Algebraic properties and Laplacians of higher-order super hypergraphs",au:"Bardhan, R., Uchat, P., Das, A. K., Das, S., & Fujita, T.",v:"Montes Taurus Journal of Pure and Applied Mathematics",d:"second round of review"},
- {y:2025,t:"patent",a:["ped"],title:"IoT-based mathematical equation analysing device",au:"Bardhan, R., & Uchat, P.",v:"Indian Patent Office",d:"Application No. 470074-001, filed August 2025; under process"},
-
- {y:2026,t:"thesis",a:["bicx"],title:"Algebra of bi-complex numbers",au:"Bardhan, R.",v:"M.Sc. dissertation, Indian Institute of Teacher Education",d:""},
- {y:2026,t:"thesis",a:["la"],title:"Mathematical anxiety, need for cognition and general self-efficacy as predictors of mathematics level selection among CBSE students",au:"Bardhan, R.",v:"M.Ed. dissertation, Indian Institute of Teacher Education",d:""},
- {y:2023,t:"thesis",a:["bicx","graph"],title:"A study on certain Diophantine equations and its application in the field of traffic network",au:"Bardhan, R.",v:"B.Sc. dissertation, Tripura University",d:""},
-
- {y:2025,t:"talk",a:["bicx"],title:"Tauberian theorems for Cesàro summability in bi-complex number space",au:"Bardhan, R.",v:"Global Assembly for Mathematical Modelling and Analysis, ICFAI Tripura",d:""},
- {y:2023,t:"talk",a:["bicx"],title:"Cesàro summable sequences of bi-complex numbers",au:"Bardhan, R.",v:"International Conference on Nonlinear Analysis and Applications, ADBU Assam",d:""},
- {y:2023,t:"talk",a:["ped"],title:"Participation of women students in higher education in the mathematical sciences in Tripura",au:"Bardhan, R.",v:"NSRGIWCD, Tripura University",d:""},
-
- {y:2025,t:"expository",a:["bicx"],title:"Mathematical frameworks for quantum innovation across disciplines",au:"Bardhan, R.",v:"Bulletin of Tripura Mathematical Society",d:"45, 22–24"},
- {y:2024,t:"expository",a:["bicx"],title:"Representational modes and graphical representation of bi-complex numbers",au:"Bardhan, R.",v:"Bulletin of Tripura Mathematical Society",d:"44, 38–45"},
- {y:2022,t:"expository",a:["ped"],title:"Nature’s own golden ratio: a real-life application",au:"Bardhan, R.",v:"Bulletin of Tripura Mathematical Society",d:"42, 39–41"}
-];
-
-const color = id => AREAS[id].field === "math" ? "var(--violet)" : "var(--edu)";
-const state = {area:"all", type:"all", q:""};
-
-function boldSelf(s){ return s.replace("Bardhan, R.","<strong>Bardhan, R.</strong>"); }
-
-/* ---- tally ---- */
 (function(){
-  const c = t => PUBS.filter(p=>p.t===t).length;
-  document.getElementById("tally").innerHTML =
-    `<b>${c("journal")}</b> journal articles, <b>${c("chapter")}</b> book chapters, <b>${c("book")+c("edited")}</b> books (authored or edited), <b>${c("conference")}</b> conference papers and <b>${c("patent")}</b> patent application, plus <b>25</b> manuscripts reviewed. Items spanning two areas are listed under their main area and tagged with the other.`;
-})();
-
-/* ---- research areas ---- */
-(function(){
-  const el = document.getElementById("areas");
-  el.innerHTML = Object.entries(FIELDS).map(([f,label])=>`
-    <div class="umbrella ${f}">
-      <h3>${label}</h3>
-      <div class="areas">
-        ${Object.entries(AREAS).filter(([,a])=>a.field===f).map(([id,a])=>{
-          const n = PUBS.filter(p=>p.a.includes(id)).length;
-          return `<div class="area"><h4>${a.name}</h4><p>${a.desc}</p><button type="button" data-goto="${id}">See ${n} works</button></div>`;
-        }).join("")}
-      </div>
-    </div>`).join("");
-  el.addEventListener("click",e=>{
-    const b = e.target.closest("[data-goto]"); if(!b) return;
-    selectArea(b.dataset.goto, true);
-  });
-})();
-
-/* ---- research map ---- */
-(function(){
-  const svg = document.getElementById("map");
-  const NS = "http://www.w3.org/2000/svg";
-  const pos = {neut:[110,90], graph:[70,250], bicx:[200,320], ethno:[420,90], la:[300,190], ped:[440,290]};
-  const counts = {}; Object.keys(AREAS).forEach(k=>counts[k]=PUBS.filter(p=>p.a.includes(k)).length);
-  const edges = {};
-  PUBS.forEach(p=>{ for(let i=0;i<p.a.length;i++) for(let j=i+1;j<p.a.length;j++){ const k=[p.a[i],p.a[j]].sort().join("|"); edges[k]=(edges[k]||0)+1; } });
-  const mk=(tag,attrs)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);return e;};
-
-  // field labels
-  [["Mathematics",20,24,"var(--violet)"],["Mathematics education",500,24,"var(--edu)"]].forEach(([t,x,y,c],i)=>{
-    const tx=mk("text",{x,y,"font-size":"12","font-weight":"600",fill:c,"text-anchor":i?"end":"start"}); tx.textContent=t; svg.appendChild(tx);
-  });
-  Object.entries(edges).forEach(([k,w])=>{
-    const [a,b]=k.split("|"), [x1,y1]=pos[a], [x2,y2]=pos[b];
-    svg.appendChild(mk("line",{x1,y1,x2,y2,stroke:"var(--muted)","stroke-opacity":"0.45","stroke-width":1+w*1.4,"stroke-linecap":"round"}));
-  });
-  Object.entries(pos).forEach(([id,[x,y]])=>{
-    const r = 14 + counts[id]*2.4;
-    const g = mk("g",{class:"node",tabindex:"0",role:"button","aria-label":`${AREAS[id].name}, ${counts[id]} works. Show publications.`});
-    g.appendChild(mk("circle",{cx:x,cy:y,r,fill:color(id),"fill-opacity":"0.16",stroke:color(id),"stroke-width":"1.5"}));
-    const n = mk("text",{x,y:y+5,"text-anchor":"middle","font-size":"15","font-weight":"600",fill:color(id)}); n.textContent=counts[id]; g.appendChild(n);
-    const below = y < 300 || id==="ped";
-    const words = AREAS[id].short.split(" ");
-    const mid = Math.ceil(words.length/2);
-    const lines = words.length>2 ? [words.slice(0,mid).join(" "),words.slice(mid).join(" ")] : [AREAS[id].short];
-    lines.forEach((ln,i)=>{
-      const ly = below ? y + r + 16 + i*14 : y - r - 10 - (lines.length-1-i)*14;
-      const t = mk("text",{x,y:ly,"text-anchor":"middle","font-size":"12",fill:"var(--ink)"}); t.textContent=ln; g.appendChild(t);
-    });
-    const go=()=>selectArea(id,true);
-    g.addEventListener("click",go);
-    g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});
-    svg.appendChild(g);
-  });
-})();
-
-/* ---- filters ---- */
-function chip(label,n,pressed,data){return `<button type="button" class="chip" aria-pressed="${pressed}" ${data}>${label}${n!=null?`<span class="n">${n}</span>`:""}</button>`;}
-function renderChips(){
-  const ac = document.getElementById("area-chips");
-  ac.innerHTML = `<span class="filter-label">Area</span>` + chip("All areas",PUBS.length,state.area==="all",'data-area="all"') +
-    Object.entries(AREAS).map(([id,a])=>chip(a.short,PUBS.filter(p=>p.a.includes(id)).length,state.area===id,`data-area="${id}"`)).join("");
-  const tc = document.getElementById("type-chips");
-  const present = Object.keys(TYPES).filter(t=>PUBS.some(p=>p.t===t));
-  tc.innerHTML = `<span class="filter-label">Type</span>` + chip("All types",null,state.type==="all",'data-type="all"') +
-    present.map(t=>chip(TYPES[t],null,state.type===t,`data-type="${t}"`)).join("");
-}
-document.getElementById("area-chips").addEventListener("click",e=>{const b=e.target.closest("[data-area]");if(b)selectArea(b.dataset.area,false);});
-document.getElementById("type-chips").addEventListener("click",e=>{const b=e.target.closest("[data-type]");if(!b)return;state.type=b.dataset.type;renderChips();renderPubs();});
-document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value.trim().toLowerCase();renderPubs();});
-
-function selectArea(id,scroll){
-  state.area=id; renderChips(); renderPubs();
-  if(scroll) document.getElementById("publications").scrollIntoView();
-}
-
-function item(p,ctx){
-  const others = p.a.filter(x=>x!==ctx).map(x=>AREAS[x].short);
-  return `<li class="pub"><span class="pub-year">${p.y}</span><div>
-    <p class="pub-title">${p.title}</p>
-    <p class="pub-authors">${boldSelf(p.au)}</p>
-    <p class="pub-venue"><em>${p.v}</em>${p.d?`, ${p.d}`:""}</p>
-    <div class="pub-meta"><span class="badge t-${p.t}">${TYPES[p.t]}</span>${others.length?`<span class="also">Also in ${others.join(", ")}</span>`:""}</div>
-  </div></li>`;
-}
-function group(id,list){
-  const a=AREAS[id];
-  return `<div class="pub-group"><h3><span class="dot" style="background:${color(id)}"></span>${a.name}<span class="count">${list.length}</span></h3>
-    <p class="desc">${FIELDS[a.field]}</p><ul class="publist">${list.map(p=>item(p,id)).join("")}</ul></div>`;
-}
-function renderPubs(){
-  const out=document.getElementById("pubs");
-  let list = PUBS.filter(p=>(state.type==="all"||p.t===state.type) &&
-    (!state.q || (p.title+" "+p.au+" "+p.v).toLowerCase().includes(state.q)));
-  list.sort((a,b)=>b.y-a.y);
-  let html="";
-  if(state.area==="all"){
-    html = Object.keys(AREAS).map(id=>{const l=list.filter(p=>p.a[0]===id);return l.length?group(id,l):"";}).join("");
-  } else {
-    const l=list.filter(p=>p.a.includes(state.area)); html = l.length?group(state.area,l):"";
+  document.documentElement.classList.add("js");
+  var links = document.querySelectorAll(".tabs a");
+  var panels = document.querySelectorAll(".panel");
+  function show(id, scroll){
+    var found = false;
+    panels.forEach(function(p){ var on = p.id === id; p.classList.toggle("active", on); if(on) found = true; });
+    if(!found){ id = "overview"; panels[0].classList.add("active"); }
+    links.forEach(function(a){ a.setAttribute("aria-current", a.getAttribute("href") === "#" + id ? "true" : "false"); });
+    if(scroll){ document.querySelector(".tabs").scrollIntoView({behavior:"smooth"}); }
   }
-  out.innerHTML = html || `<p class="empty">No works match these filters. <button type="button" id="reset">Show all publications</button></p>`;
-  const r=document.getElementById("reset");
-  if(r) r.addEventListener("click",()=>{state.area="all";state.type="all";state.q="";document.getElementById("q").value="";renderChips();renderPubs();});
-}
-renderChips(); renderPubs();
+  links.forEach(function(a){
+    a.addEventListener("click", function(e){
+      e.preventDefault();
+      var id = a.getAttribute("href").slice(1);
+      history.replaceState(null, "", "#" + id);
+      show(id, true);
+    });
+  });
+  show(location.hash.slice(1) || "overview", false);
+})();
 </script>
 </body>
 </html>
